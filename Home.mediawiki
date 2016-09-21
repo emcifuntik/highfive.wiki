@@ -1,0 +1,43 @@
+__NOTOC__
+== Добро пожаловать ==
+На этой странице вы можете найти информацию о HighFive Multiplayer.
+
+Наш проект находится на стадии разработки, поэтому wiki будет заполняться постепенно.
+
+
+<div style="width: 47%; float: left; height: 250px; padding-left: 0;">
+<div style="background-color: orange; color: black; font-size: 8pt; font-style: Verdana; text-align: center; vertical-align: middle; padding-left: 25px; padding-top: 2px; padding-bottom: 2px; border-bottom: 1px black solid;">HighFive Multiplayer</div>
+*Основная информация
+**[[Описание|Что такое HighFive Multiplayer?]]
+**[[Команда|Наша команда]]
+**[[ЧАВО|Часто задаваемые вопросы]]
+*С чего начать
+**[[Client_Documentation|Документация клиентской части]]
+**[[Server_Documentation|Документация серверной части]]
+</div>
+<div style="width: 47%; float: right; height: 250px; padding-left: 0;">
+<div style="background-color: orange; color:black; font-size: 8pt; font-style: Verdana; text-align: center; vertical-align: middle; padding-left: 25px; padding-top: 2px; padding-bottom: 2px; border-bottom: 1px black solid;">Other</div>
+*Wiki на других языках
+**[[Main_Page_EN|English]]
+</div>
+<br />
+<div style="width: 47%; float: left; height: 300px; padding-left: 0;">
+<div style="background-color: cyan; color:black; font-size: 8pt; font-style: Verdana; text-align: center; vertical-align: middle; padding-left: 25px; padding-top: 2px; padding-bottom: 2px; border-bottom: 1px black solid;">Написание скриптов</div>
+*Основное
+**[[Scripting_Tutorials|Обучение]]
+**[[Scripting_Resources|Ресурсы]]
+**[[Scripting_Limits|Ограничения]]
+*Сервер
+**[[Server_Functions|Серверные функции]]
+**[[Server_Events|Серверные события]]
+*Клиент
+**[[Client_Functions|Клиентские функции]]
+**[[Client_Events|Клиентские события]]
+
+</div>
+<div style="width: 47%; float: right; height: 300px; padding-left: 0;">
+<div style="background-color: cyan; color:black; font-size: 8pt; font-style: Verdana; text-align: center; vertical-align: middle; padding-left: 25px; padding-top: 2px; padding-bottom: 2px; border-bottom: 1px black solid;">Ссылки</div>
+*[http://www.highv.xyz Сайт]
+*[http://forum.highv.xyz Форум]
+*[http://bugs.highv.xyz Баг-трекер]
+</div>
